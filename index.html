@@ -8,6 +8,22 @@
     <script src="./script.js" defer></script>
 </head>
 <body>
-    <h1>Hello World!</h1>
+    <h1>Shorts to long video converter</h1>
+    <p>This website will help you convert any YouTube link from
+        a short format, which is ugly and has lots of buttons, into
+        a normal video format, if you want to use it with external
+        resources such as <strong>y2mate</strong>.
+    </p>
+
+    <div class="input">
+        <label for="user-input">Put your link here:</label>
+        <input type="text" id="short-link" name="user-input" 
+        placeholder="https://www.youtube.com/shorts/xxxxxxxxxxx">
+    </div>
+
+    <div class="output">
+        <h2>Converted link</h2>
+        <p id="converted-link"></p>
+    </div>
 </body>
 </html>
